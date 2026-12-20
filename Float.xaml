@@ -1,0 +1,20 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  Width="278" Height="94" Background="Transparent" WindowStyle="None" AllowsTransparency="True"
+  ShowActivated="False" Focusable="False" IsHitTestVisible="False" Topmost="True" ShowInTaskbar="False"
+  ResizeMode="NoResize" FontFamily="Microsoft YaHei UI" FontSize="12" Foreground="White" Title="日常管家进度" UseLayoutRounding="True">
+ <Border Background="#38101F36" CornerRadius="7" Padding="10,6" IsHitTestVisible="False">
+  <StackPanel Opacity="0.68">
+   <StackPanel.Effect><DropShadowEffect ShadowDepth="0" Color="#101C2C" BlurRadius="3" Opacity="0.95"/></StackPanel.Effect>
+   <DockPanel Height="18">
+    <TextBlock Name="Clock" DockPanel.Dock="Right" Text="00:00:00" FontFamily="Consolas" FontSize="13" VerticalAlignment="Center"/>
+    <TextBlock Name="Count" Text="日常管家" FontWeight="SemiBold" VerticalAlignment="Center"/>
+   </DockPanel>
+   <Grid Height="2" Margin="0,3,0,4" Background="#46FFFFFF">
+    <Border Name="Bar" Background="#BDD9FF" Width="0" HorizontalAlignment="Left"/>
+   </Grid>
+   <DockPanel Height="19"><TextBlock Text="模拟器" Width="48" Foreground="#CEEAFF"/><TextBlock Name="Phone" Text="空闲" TextTrimming="CharacterEllipsis"/></DockPanel>
+   <DockPanel Height="19"><TextBlock Text="程序" Width="48" Foreground="#CEEAFF"/><TextBlock Name="PC" Text="空闲" TextTrimming="CharacterEllipsis"/></DockPanel>
+   <TextBlock Name="Last" FontSize="11" Height="17" Foreground="#E0EBF7" TextTrimming="CharacterEllipsis"/>
+  </StackPanel>
+ </Border>
+</Window>

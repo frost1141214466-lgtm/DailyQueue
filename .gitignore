@@ -1,0 +1,14 @@
+bin/
+outputs/
+MockPlayer/
+test-*/
+*.exe
+*.dll
+*.json
+*.bak
+*.new
+*.log
+*.old
+*.gate
+*.png
+*.zip
